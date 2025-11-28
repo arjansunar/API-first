@@ -54,8 +54,8 @@ flowchart LR
 # Expectations
 
 - Decide on a API contract
-- Generate Server boilerplates
+- Generate Server boilerplates 🌟
 - Generate Tests for api responses
 - Generate Mock apis
-- Generate Client sdk/api handlers
-- Generate API response validators
+- Generate Client sdk/api handlers 🌟
+- Generate API response validators 🌟
