@@ -4,4 +4,5 @@ dist
 *.local
 .vite-inspect
 .remote-assets
+demo/
 components.d.ts
